@@ -3,8 +3,10 @@
 using namespace std;
 
 int main() {
-    int a=4 , b=6;
-    int sum = a+b;
-    cout<<"the sum is "<<sum;
+    int l ;
+    cout<<"enter the lenght of the rectangular: ";
+    cin>>l;
+
+    cout<<"the squera of the number is   is "<< l*l ;
     return 0;
 }
